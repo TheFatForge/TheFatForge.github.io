@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fat Forge LLC - PC & Mobile Apps and Games</title>
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+        /* Updated color scheme from the logo */
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e1b4b 0%, #1a1a2d 100%);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white min-h-screen flex flex-col">
+
+<!-- Header -->
+<header class="bg-black bg-opacity-30 backdrop-blur-md sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="text-2xl font-orbitron font-bold">
+            <a href="#">The Fat Forge</a>
+        </div>
+        <ul class="flex items-center space-x-6">
+            <li><a href="#about" class="hover:text-amber-300 transition-colors duration-300">About Us</a></li>
+            <li><a href="#portfolio" class="hover:text-amber-300 transition-colors duration-300">Portfolio</a></li>
+            <li><a href="#contact" class="hover:text-amber-300 transition-colors duration-300">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Main Content -->
+<main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-24 text-center">
+        <h1 class="text-5xl md:text-7xl font-orbitron font-bold mb-4 animate-fade-in-down">Crafting Digital Adventures</h1>
+        <p class="text-lg md:text-xl text-purple-200 max-w-3xl mx-auto mb-8">We are The Fat Forge, an independent studio dedicated to creating immersive apps and games for PC and Mobile.</p>
+        <a href="#portfolio" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-transform duration-300 transform hover:scale-105">
+            Explore Our Work
+        </a>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-black bg-opacity-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-orbitron font-bold mb-6">Who We Are</h2>
+            <p class="max-w-3xl mx-auto text-purple-100 leading-relaxed">
+                Based in sunny Arizona, The Fat Forge LLC was founded with a passion for innovative gameplay. Our mission is to build memorable experiences that challenge the mind and entertain the brain. From utility apps to epic game sagas, every project is forged with heart and soul to ensure quality, creativity, and fun.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-orbitron font-bold text-center mb-12">Our Flagship Project</h2>
+            <div class="flex justify-center">
+                <!-- Portfolio Item 1 -->
+                <div class="bg-gray-800 bg-opacity-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 max-w-4xl">
+                    <img src="assets/images/dundies_revenge_screenshot.png" alt="Dundie's Revenge Gameplay Screenshot" class="w-full h-auto" onerror="this.onerror=null;this.src='https://placehold.co/1200x675/1a1a2d/ffffff?text=Dundie%27s+Revenge';">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold font-orbitron mb-2">Dundie's Revenge</h3>
+                        <p class="text-purple-200 mb-4">A Bullet Haven game centered on one of our favorite Puppies, Dundie!</p>
+                        <p class="text-purple-200 mb-4">Can you outlast the waves of monsters, dodge their attacks, and ultimately save the day?</p>
+                        <span class="inline-block bg-amber-500 text-white text-sm font-semibold px-3 py-1 rounded-full">PC Game</span>
+                        <span class="inline-block bg-cyan-500 text-white text-sm font-semibold px-3 py-1 rounded-full ml-2">In Development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black bg-opacity-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-orbitron font-bold mb-6">Get In Touch</h2>
+            <p class="max-w-2xl mx-auto text-purple-100 mb-8">
+                Have a question, a project idea, or just want to say hello? We'd love to hear from you.
+            </p>
+            <a href="mailto:thefatforge@gmail.com" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-transform duration-300 transform hover:scale-105">
+                thefatforge@gmail.com
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-black bg-opacity-30 py-6">
+    <div class="container mx-auto px-6 text-center text-purple-200">
+        <p>&copy; 2025 The Fat Forge LLC. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
